@@ -2,7 +2,8 @@ import express from "express";
 import bodyParser from "body-parser";
 import cors from "cors";
 
-let products = [
+// เก็บข้อมูลเริ่มต้นไว้ในตัวแปรแยก
+const initialProducts = [
   {
     id: 1,
     name: "Fond - Neutral",
@@ -86,6 +87,9 @@ let products = [
       "Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.",
   },
 ];
+
+// ตัวแปร products ที่จะถูกแก้ไข
+let products = [...initialProducts];
 
 const app = express();
 const port = 4001;
